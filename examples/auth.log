@@ -1,0 +1,113 @@
+Nov 30 02:14:00 condor-web sshd[4665]: Failed password for deploy from 203.0.113.45 port 35357 ssh2
+Nov 30 02:14:04 condor-web sshd[5370]: Failed password for deploy from 203.0.113.45 port 53913 ssh2
+Nov 30 02:14:08 condor-web sshd[5842]: Failed password for deploy from 203.0.113.45 port 37491 ssh2
+Nov 30 02:14:12 condor-web sshd[8500]: Failed password for deploy from 203.0.113.45 port 48165 ssh2
+Nov 30 02:14:16 condor-web sshd[2765]: Failed password for deploy from 203.0.113.45 port 32998 ssh2
+Nov 30 02:14:20 condor-web sshd[5845]: Failed password for deploy from 203.0.113.45 port 30811 ssh2
+Nov 30 02:14:24 condor-web sshd[1238]: Failed password for deploy from 203.0.113.45 port 36008 ssh2
+Nov 30 02:14:28 condor-web sshd[7775]: Failed password for deploy from 203.0.113.45 port 37543 ssh2
+Nov 30 02:14:32 condor-web sshd[1655]: Failed password for deploy from 203.0.113.45 port 42315 ssh2
+Nov 30 02:14:36 condor-web sshd[4926]: Failed password for deploy from 203.0.113.45 port 57591 ssh2
+Nov 30 02:14:40 condor-web sshd[3654]: Failed password for deploy from 203.0.113.45 port 37573 ssh2
+Nov 30 02:14:44 condor-web sshd[8387]: Failed password for deploy from 203.0.113.45 port 40969 ssh2
+Nov 30 02:14:48 condor-web sshd[4955]: Failed password for deploy from 203.0.113.45 port 40416 ssh2
+Nov 30 02:14:52 condor-web sshd[2684]: Failed password for deploy from 203.0.113.45 port 58514 ssh2
+Nov 30 02:14:56 condor-web sshd[7197]: Failed password for deploy from 203.0.113.45 port 49269 ssh2
+Nov 30 02:15:00 condor-web sshd[5151]: Failed password for deploy from 203.0.113.45 port 61261 ssh2
+Nov 30 02:15:04 condor-web sshd[6152]: Failed password for deploy from 203.0.113.45 port 36562 ssh2
+Nov 30 02:15:08 condor-web sshd[4401]: Failed password for deploy from 203.0.113.45 port 50802 ssh2
+Nov 30 02:15:12 condor-web sshd[1649]: Failed password for deploy from 203.0.113.45 port 31786 ssh2
+Nov 30 02:15:16 condor-web sshd[1172]: Failed password for deploy from 203.0.113.45 port 49369 ssh2
+Nov 30 02:15:20 condor-web sshd[6246]: Failed password for deploy from 203.0.113.45 port 59481 ssh2
+Nov 30 02:15:24 condor-web sshd[7410]: Failed password for deploy from 203.0.113.45 port 50531 ssh2
+Nov 30 02:15:28 condor-web sshd[7529]: Failed password for deploy from 203.0.113.45 port 34126 ssh2
+Nov 30 02:15:32 condor-web sshd[2051]: Failed password for deploy from 203.0.113.45 port 50797 ssh2
+Nov 30 02:15:36 condor-web sshd[8468]: Failed password for deploy from 203.0.113.45 port 37298 ssh2
+Nov 30 02:15:40 condor-web sshd[5097]: Failed password for deploy from 203.0.113.45 port 44102 ssh2
+Nov 30 02:15:44 condor-web sshd[9895]: Failed password for deploy from 203.0.113.45 port 60731 ssh2
+Nov 30 02:15:48 condor-web sshd[6829]: Failed password for deploy from 203.0.113.45 port 46979 ssh2
+Nov 30 02:15:52 condor-web sshd[4001]: Failed password for deploy from 203.0.113.45 port 43620 ssh2
+Nov 30 02:15:56 condor-web sshd[6035]: Failed password for deploy from 203.0.113.45 port 43055 ssh2
+Nov 30 02:16:00 condor-web sshd[5036]: Failed password for deploy from 203.0.113.45 port 53623 ssh2
+Nov 30 02:16:04 condor-web sshd[2333]: Failed password for deploy from 203.0.113.45 port 48401 ssh2
+Nov 30 02:16:08 condor-web sshd[2464]: Failed password for deploy from 203.0.113.45 port 59353 ssh2
+Nov 30 02:16:12 condor-web sshd[2482]: Failed password for deploy from 203.0.113.45 port 52209 ssh2
+Nov 30 02:16:16 condor-web sshd[4726]: Failed password for deploy from 203.0.113.45 port 55590 ssh2
+Nov 30 02:16:20 condor-web sshd[6026]: Failed password for deploy from 203.0.113.45 port 32690 ssh2
+Nov 30 02:16:24 condor-web sshd[6361]: Failed password for deploy from 203.0.113.45 port 42242 ssh2
+Nov 30 02:16:28 condor-web sshd[6189]: Failed password for deploy from 203.0.113.45 port 49844 ssh2
+Nov 30 02:16:32 condor-web sshd[5027]: Failed password for deploy from 203.0.113.45 port 51910 ssh2
+Nov 30 02:16:36 condor-web sshd[2653]: Failed password for deploy from 203.0.113.45 port 36032 ssh2
+Nov 30 02:16:40 condor-web sshd[5015]: Failed password for deploy from 203.0.113.45 port 44428 ssh2
+Nov 30 02:16:44 condor-web sshd[1333]: Failed password for deploy from 203.0.113.45 port 45975 ssh2
+Nov 30 02:16:48 condor-web sshd[7582]: Failed password for deploy from 203.0.113.45 port 34740 ssh2
+Nov 30 02:16:52 condor-web sshd[5391]: Failed password for deploy from 203.0.113.45 port 34647 ssh2
+Nov 30 02:16:56 condor-web sshd[2230]: Failed password for deploy from 203.0.113.45 port 31409 ssh2
+Nov 30 02:17:00 condor-web sshd[1162]: Failed password for deploy from 203.0.113.45 port 49059 ssh2
+Nov 30 02:17:04 condor-web sshd[6884]: Failed password for deploy from 203.0.113.45 port 62326 ssh2
+Nov 30 02:17:08 condor-web sshd[8681]: Failed password for deploy from 203.0.113.45 port 40104 ssh2
+Nov 30 02:17:19 condor-web sshd[2653]: Accepted password for deploy from 203.0.113.45 port 62861 ssh2
+Nov 30 02:19:19 condor-web sudo: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/id
+Nov 30 02:22:19 condor-web sudo: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Nov 30 02:25:19 condor-web sudo: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/useradd -m -s /bin/bash soporte
+Nov 30 02:28:19 condor-web sudo: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/crontab -e
+Nov 30 04:40:00 condor-web sshd[6375]: Failed password for invalid user admin from 198.51.100.23 port 35053 ssh2
+Nov 30 04:40:09 condor-web sshd[9343]: Failed password for invalid user test from 198.51.100.23 port 41353 ssh2
+Nov 30 04:40:18 condor-web sshd[3942]: Failed password for invalid user oracle from 198.51.100.23 port 39801 ssh2
+Nov 30 04:40:27 condor-web sshd[3318]: Failed password for invalid user postgres from 198.51.100.23 port 50957 ssh2
+Nov 30 04:40:36 condor-web sshd[6007]: Failed password for invalid user ubuntu from 198.51.100.23 port 37004 ssh2
+Nov 30 04:40:45 condor-web sshd[9427]: Failed password for invalid user user from 198.51.100.23 port 49234 ssh2
+Nov 30 04:40:54 condor-web sshd[3069]: Failed password for git from 198.51.100.23 port 43548 ssh2
+Nov 30 04:41:03 condor-web sshd[3321]: Failed password for invalid user ftp from 198.51.100.23 port 32081 ssh2
+Nov 30 04:41:12 condor-web sshd[6178]: Failed password for invalid user pi from 198.51.100.23 port 43463 ssh2
+Nov 30 04:41:21 condor-web sshd[3918]: Failed password for invalid user guest from 198.51.100.23 port 49590 ssh2
+Nov 30 07:01:41 condor-web sshd[7245]: Failed password for deploy from 10.0.0.38 port 44195 ssh2
+Nov 30 07:01:46 condor-web sshd[1475]: Accepted publickey for deploy from 10.0.0.23 port 64578 ssh2
+Nov 30 07:19:29 condor-web sshd[5233]: Accepted publickey for marta from 10.0.0.16 port 37127 ssh2
+Nov 30 07:47:24 condor-web sshd[1777]: Accepted publickey for edinson from 10.0.0.38 port 50079 ssh2
+Nov 30 07:48:53 condor-web sshd[4024]: Accepted publickey for marta from 10.0.0.13 port 52572 ssh2
+Nov 30 07:49:17 condor-web sshd[4803]: Accepted publickey for deploy from 10.0.0.27 port 56506 ssh2
+Nov 30 08:42:29 condor-web sshd[6330]: Accepted publickey for marta from 10.0.0.10 port 56366 ssh2
+Nov 30 08:54:09 condor-web sshd[3592]: Accepted publickey for marta from 10.0.0.19 port 57274 ssh2
+Nov 30 09:03:00 condor-web sudo: edinson : TTY=pts/1 ; PWD=/home/edinson ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 09:36:59 condor-web sshd[8364]: Accepted publickey for edinson from 10.0.0.25 port 60949 ssh2
+Nov 30 09:58:39 condor-web sshd[9288]: Accepted publickey for edinson from 10.0.0.20 port 46730 ssh2
+Nov 30 10:01:25 condor-web sshd[3625]: Failed password for edinson from 10.0.0.40 port 59207 ssh2
+Nov 30 10:01:30 condor-web sshd[9295]: Accepted publickey for edinson from 10.0.0.32 port 57961 ssh2
+Nov 30 10:48:33 condor-web sshd[4782]: Accepted publickey for marta from 10.0.0.21 port 44338 ssh2
+Nov 30 11:01:15 condor-web sshd[3214]: Accepted publickey for edinson from 10.0.0.35 port 52222 ssh2
+Nov 30 11:04:15 condor-web sshd[3754]: Accepted publickey for edinson from 10.0.0.40 port 47885 ssh2
+Nov 30 11:22:00 condor-web sshd[8088]: Accepted password for root from 192.0.2.10 port 40347 ssh2
+Nov 30 11:46:56 condor-web sshd[6200]: Accepted publickey for edinson from 10.0.0.13 port 32004 ssh2
+Nov 30 11:57:51 condor-web sshd[8072]: Accepted publickey for deploy from 10.0.0.40 port 31364 ssh2
+Nov 30 12:06:18 condor-web sshd[4180]: Accepted publickey for deploy from 10.0.0.23 port 62266 ssh2
+Nov 30 12:21:26 condor-web sshd[9008]: Accepted publickey for edinson from 10.0.0.37 port 38870 ssh2
+Nov 30 13:03:35 condor-web sshd[9269]: Accepted publickey for marta from 10.0.0.16 port 57092 ssh2
+Nov 30 13:13:17 condor-web sshd[9972]: Failed password for deploy from 10.0.0.22 port 52534 ssh2
+Nov 30 13:13:22 condor-web sshd[9754]: Accepted publickey for deploy from 10.0.0.39 port 61752 ssh2
+Nov 30 13:37:59 condor-web sshd[7623]: Accepted publickey for edinson from 10.0.0.33 port 57152 ssh2
+Nov 30 13:50:59 condor-web sshd[9498]: Accepted publickey for deploy from 10.0.0.14 port 43466 ssh2
+Nov 30 14:38:06 condor-web sshd[3961]: Accepted publickey for edinson from 10.0.0.27 port 36003 ssh2
+Nov 30 14:42:37 condor-web sshd[7443]: Accepted publickey for edinson from 10.0.0.26 port 54282 ssh2
+Nov 30 14:46:01 condor-web sshd[7448]: Failed password for marta from 10.0.0.32 port 41164 ssh2
+Nov 30 14:46:06 condor-web sshd[9228]: Accepted publickey for marta from 10.0.0.15 port 44872 ssh2
+Nov 30 14:52:27 condor-web sshd[9849]: Accepted publickey for marta from 10.0.0.27 port 51701 ssh2
+Nov 30 15:05:00 condor-web sudo: practicante : 3 incorrect password attempts ; TTY=pts/0 ; PWD=/home/practicante ; USER=root ; COMMAND=/bin/bash
+Nov 30 15:07:00 condor-web sudo: practicante : 2 incorrect password attempts ; TTY=pts/0 ; PWD=/home/practicante ; USER=root ; COMMAND=/bin/bash
+Nov 30 15:22:59 condor-web sshd[5411]: Accepted publickey for deploy from 10.0.0.39 port 30374 ssh2
+Nov 30 15:41:06 condor-web sshd[6263]: Accepted publickey for marta from 10.0.0.35 port 57937 ssh2
+Nov 30 15:53:19 condor-web sshd[8386]: Accepted publickey for deploy from 10.0.0.26 port 44627 ssh2
+Nov 30 15:54:03 condor-web sshd[9181]: Accepted publickey for deploy from 10.0.0.19 port 63114 ssh2
+Nov 30 16:16:13 condor-web sshd[1621]: Accepted publickey for edinson from 10.0.0.37 port 44260 ssh2
+Nov 30 16:29:15 condor-web sshd[7192]: Accepted publickey for deploy from 10.0.0.11 port 43133 ssh2
+Nov 30 16:35:54 condor-web sshd[2199]: Accepted publickey for edinson from 10.0.0.23 port 54918 ssh2
+Nov 30 17:11:28 condor-web sshd[7139]: Accepted publickey for deploy from 10.0.0.34 port 35666 ssh2
+Nov 30 17:24:50 condor-web sshd[7386]: Failed password for edinson from 10.0.0.10 port 58361 ssh2
+Nov 30 17:24:55 condor-web sshd[1034]: Accepted publickey for edinson from 10.0.0.29 port 59188 ssh2
+Nov 30 17:45:23 condor-web sshd[8762]: Accepted publickey for marta from 10.0.0.25 port 37483 ssh2
+Nov 30 17:47:00 condor-web sshd[9205]: Accepted publickey for marta from 10.0.0.20 port 57663 ssh2
+Nov 30 19:09:58 condor-web sshd[7193]: Accepted publickey for edinson from 10.0.0.29 port 35023 ssh2
+Nov 30 19:29:23 condor-web sshd[2638]: Accepted publickey for edinson from 10.0.0.39 port 42183 ssh2
+Nov 30 19:34:20 condor-web sshd[3179]: Accepted publickey for edinson from 10.0.0.12 port 41121 ssh2
+Nov 30 19:35:51 condor-web sshd[2154]: Failed password for marta from 10.0.0.40 port 35454 ssh2
+Nov 30 19:35:56 condor-web sshd[1273]: Accepted publickey for marta from 10.0.0.37 port 59687 ssh2
