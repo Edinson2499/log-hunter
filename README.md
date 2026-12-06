@@ -43,7 +43,7 @@ Cada hallazgo incluye la **evidencia** (archivo, número de línea y línea orig
 ## 🚀 Uso
 
 ```bash
-git clone https://github.com/<tu-usuario>/log-hunter.git
+git clone https://github.com/Edinson2499/log-hunter.git
 cd log-hunter
 python -m venv .venv && source .venv/bin/activate     # en Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
